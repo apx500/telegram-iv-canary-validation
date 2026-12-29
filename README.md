@@ -1,1 +1,0 @@
-# telegram-iv-canary-validation
