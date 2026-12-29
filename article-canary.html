@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IV Embed Canary Article</title>
+<meta property="og:title" content="IV Embed Canary Article">
+<meta property="og:description" content="Benign Instant View embed validation article.">
+</head>
+<body>
+<article>
+  <h1>IV Embed Canary Article</h1>
+  <p>This is a benign security-research test article. The embedded frame below
+  only writes a marker into the parent page title if it executes in the
+  parent origin. It does not read credentials, does not exfiltrate anything,
+  and does not contact any third party.</p>
+  <p>Expected marker if the javascript: embed executes in the Instant View
+  client origin: IV-CANARY-EXECUTED appears in the page title / document.</p>
+  <figure>
+    <iframe src="javascript:document.title='IV-CANARY-EXECUTED';void(0)" width="640" height="360"></iframe>
+    <figcaption>Benign canary embed</figcaption>
+  </figure>
+  <p>Control article variant: replace the iframe src with
+  https://example.com/ — no marker should appear.</p>
+</article>
+</body>
+</html>
